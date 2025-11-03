@@ -1,0 +1,23 @@
+{
+  "n": 18,
+  "edges": [
+    {"from": 0, "to": 1, "weight": 1},
+    {"from": 0, "to": 2, "weight": 2},
+    {"from": 1, "to": 3, "weight": 3},
+    {"from": 2, "to": 4, "weight": 1},
+    {"from": 3, "to": 5, "weight": 4},
+    {"from": 3, "to": 6, "weight": 5},
+    {"from": 4, "to": 7, "weight": 2},
+    {"from": 5, "to": 8, "weight": 3},
+    {"from": 6, "to": 9, "weight": 2},
+    {"from": 7, "to": 10, "weight": 6},
+    {"from": 8, "to": 11, "weight": 1},
+    {"from": 9, "to": 12, "weight": 5},
+    {"from": 10, "to": 13, "weight": 4},
+    {"from": 11, "to": 14, "weight": 2},
+    {"from": 12, "to": 15, "weight": 3},
+    {"from": 13, "to": 16, "weight": 4},
+    {"from": 14, "to": 17, "weight": 5}
+  ],
+  "source": 0
+}
